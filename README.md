@@ -4,7 +4,7 @@ A collection of lessons covering the fundamentals of **HTML**, **CSS**, and **Ja
 
 ---
 
-## 🧰 Setup in VS Code / Codespaces
+## Setup in VS Code / Codespaces
 
 ### **Required Extensions**
 
@@ -19,7 +19,7 @@ A collection of lessons covering the fundamentals of **HTML**, **CSS**, and **Ja
 
 ---
 
-## 🌐 Online Playgrounds
+## Online Playgrounds
 
 Experiment with HTML, CSS, and JS without any setup:
 
@@ -28,7 +28,7 @@ Experiment with HTML, CSS, and JS without any setup:
 
 ---
 
-## 📚 Study Resources
+## Study Resources
 
 Strengthen your understanding through these tutorials and guides:
 
@@ -43,7 +43,7 @@ Strengthen your understanding through these tutorials and guides:
 
 ---
 
-## 🎨 Design Principles
+## Design Principles
 
 Resources to explore design, color, and layout fundamentals:
 
@@ -54,7 +54,7 @@ Resources to explore design, color, and layout fundamentals:
 
 ---
 
-## 🕹️ Fun Stuff
+## Fun Stuff
 
 Explore web nostalgia and creative design archives:
 
