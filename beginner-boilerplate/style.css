@@ -1,9 +1,11 @@
 /* GENERAL BODY STYLE */
+
+/* Show cascading with background color, first here, then in head, then in tag.  */
 body {
     font-family: 'Courier New', monospace; /* sets a typewriter-style font */
     margin: 20px; /* adds space around everything (px = pixels, tiny screen units) */
     /* background-color moved to internal <script> in head as example */
-    /* background-color: #0B0B2B; */
+    background-color: #FFFFFF;
     color: #ffffff; /* makes all text white */
     text-align: center; /* centers all text by default */
 }
