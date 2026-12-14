@@ -61,7 +61,6 @@ Explore web nostalgia and creative design archives:
 * [Cursors (Icons8)](https://icons8.com/icons/set/cursor-click-16x16) – Fun cursor icons.
 * [Web Design Museum](https://www.webdesignmuseum.org/all-websites/page/3?ordr=default) – A timeline of past web design styles.
 * [The First Website Ever](https://info.cern.ch/hypertext/WWW/TheProject.html) – The original 1991 CERN project, still online.
-* [Gifcities](https://gifcities.org/) – An archive of early web GIFs.
 * [Neocities](https://neocities.org/browse?sort_by=special_sauce&tag=gifs) – Browse handmade retro-style web pages.
 * [90s Backgrounds Archive](https://pixelmoondust.neocities.org/archives/archivedtiles/backgroundsindex) – A repository of early web background GIFs.
 

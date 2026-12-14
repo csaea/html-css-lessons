@@ -1,8 +1,22 @@
+/* ---------- COLORS ----------
+   Set once here, use anywhere with var(--name). */
+:root {
+    --text:         #333;     /* body text */
+    --heading:      #000;     /* h1 */
+    --purple:       #6A0DAD;  /* h2 */
+    --gold:         #82750B;  /* h3 */
+    --link:         blue;
+    --border:       #999;     /* table lines */
+    --light:        #eee;     /* table header background */
+    --button:       darkblue;
+    --button-hover: navy;
+}
+
 /* General body style */
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
-    color: #333;
+    color: var(--text);
     text-align: center;
 
     cursor: url('cursor.png') 16 16, auto;
@@ -40,14 +54,14 @@ h1, h2, h3 {
 
 /* Headings */
 h1 {
-    color: #000;
+    color: var(--heading);
     padding-bottom: 5px;
 }
 h2 {
-    color: #6A0DAD;
+    color: var(--purple);
 }
 h3 {
-    color: #82750B;
+    color: var(--gold);
 }
 
 /* Paragraphs and links */
@@ -55,7 +69,7 @@ p {
     line-height: 1.6;
 }
 a {
-    color: blue;
+    color: var(--link);
     text-decoration: none;
 }
 a:hover {
@@ -85,12 +99,12 @@ table {
 }
 
 th, td {
-    border: 1px solid #999;
+    border: 1px solid var(--border);
     padding: 8px;
     text-align: left;
 }
 th {
-    background-color: #eee;
+    background-color: var(--light);
 }
 
 /* Form */
@@ -105,7 +119,7 @@ input, textarea {
     margin-top: 5px;
 }
 input[type="submit"] {
-    background-color: darkblue;
+    background-color: var(--button);
     color: white;
     border: none;
     padding: 10px;
@@ -114,5 +128,5 @@ input[type="submit"] {
     border-radius: 4px;
 }
 input[type="submit"]:hover {
-    background-color: navy;
+    background-color: var(--button-hover);
 }
